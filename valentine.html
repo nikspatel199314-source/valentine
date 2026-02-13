@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day 2026 - Monika My Beautiful Wife</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@400;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hearts-container {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            color: rgba(255, 255, 255, 0.6);
+            animation: float 10s infinite ease-in;
+            bottom: -100px;
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg) scale(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(720deg) scale(0.5);
+                opacity: 0;
+            }
+        }
+        
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 5rem;
+            color: #fff;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            margin-bottom: 10px;
+            animation: heartbeat 2s infinite;
+        }
+        
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .subtitle {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: #ffd700;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 20px 0;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            transform: translateY(50px);
+            opacity: 0;
+            animation: slideUp 1s forwards;
+        }
+        
+        @keyframes slideUp {
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        .card:nth-child(2) { animation-delay: 0.2s; }
+        .card:nth-child(3) { animation-delay: 0.4s; }
+        .card:nth-child(4) { animation-delay: 0.6s; }
+        
+        .love-text {
+            color: #fff;
+            font-size: 1.3rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        
+        .highlight {
+            color: #ffd700;
+            font-weight: bold;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin: 10px;
+            transition: all 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            border: none;
+            cursor: pointer;
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+        
+        .hidden-message {
+            display: none;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            color: #5d4037;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 20px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5rem;
+            border: 3px dashed #e74c3c;
+            animation: fadeIn 0.5s;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        
+        .countdown-item {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 15px;
+            min-width: 100px;
+            border: 2px solid rgba(255,255,255,0.4);
+        }
+        
+        .countdown-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #ffd700;
+            display: block;
+        }
+        
+        .countdown-label {
+            color: #fff;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+        
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .photo-frame {
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            transform: rotate(-3deg);
+            transition: all 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        
+        .photo-frame:hover {
+            transform: rotate(0deg) scale(1.05);
+            z-index: 10;
+        }
+        
+        .photo-placeholder {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            height: 150px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+        
+        .rose {
+            position: fixed;
+            font-size: 30px;
+            animation: fall linear infinite;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+        
+        .typing-text::after {
+            content: '|';
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+        
+        @media (max-width: 600px) {
+            .title { font-size: 2.5rem; }
+            .subtitle { font-size: 1.5rem; }
+            .card { padding: 15px; margin: 10px 5px; }
+            .container { padding: 20px 10px; }
+            .eiffel-tower { font-size: 80px !important; }
+            .proposer { font-size: 60px !important; }
+            .ring { font-size: 40px !important; }
+            .knee-text { font-size: 1.8rem !important; }
+            .proposal-text { font-size: 1.5rem !important; }
+            .music-player { padding: 15px; margin: 20px 10px; }
+            .music-title { font-size: 1.5rem !important; }
+            .song-btn { padding: 12px 15px; font-size: 0.9rem; }
+            .lyrics-display { padding: 15px; font-size: 0.85rem; min-height: 100px; }
+            .countdown { gap: 10px; }
+            .countdown-item { padding: 10px; min-width: 60px; }
+            .countdown-number { font-size: 1.5rem; }
+            .photo-gallery { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+            .btn { padding: 12px 25px; font-size: 1rem; }
+            .auto-music-btn { width: 50px; height: 50px; font-size: 20px; bottom: 10px; right: 10px; }
+        }
+        
+        @media (max-width: 400px) {
+            .title { font-size: 2rem; }
+            .subtitle { font-size: 1.2rem; }
+            .card { padding: 10px; }
+        }
+        
+        /* Eiffel Tower Proposal Animation */
+        .paris-proposal {
+            position: relative;
+            background: linear-gradient(to bottom, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            padding: 60px 20px;
+            border-radius: 20px;
+            margin: 40px 0;
+            overflow: hidden;
+        }
+        
+        .eiffel-tower {
+            font-size: 150px;
+            text-align: center;
+            animation: towerGlow 2s infinite alternate;
+            filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.5));
+        }
+        
+        @keyframes towerGlow {
+            0% { filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.3)); }
+            100% { filter: drop-shadow(0 0 40px rgba(255, 215, 0, 0.8)); }
+        }
+        
+        .sparkle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: gold;
+            border-radius: 50%;
+            animation: sparkle 1.5s infinite;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+        
+        .proposal-text {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5rem;
+            color: #fff;
+            text-align: center;
+            margin-top: 20px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .paris-night {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+        
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 2s infinite;
+        }
+        
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+        
+        .heart-up {
+            position: absolute;
+            font-size: 30px;
+            animation: floatUp 3s linear infinite;
+        }
+        
+        @keyframes floatUp {
+            0% { transform: translateY(100px) scale(0); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateY(-200px) scale(1); opacity: 0; }
+        }
+        
+        /* Music Player */
+        .music-player {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        
+        .music-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: #ffd700;
+            margin-bottom: 20px;
+        }
+        
+        .song-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .song-btn {
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            border-radius: 15px;
+            padding: 15px 20px;
+            color: white;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .song-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.02);
+        }
+        
+        .song-btn.playing {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            border-color: #ffd700;
+        }
+        
+        .now-playing {
+            color: #ffd700;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            font-style: italic;
+        }
+        
+        .music-note {
+            display: inline-block;
+            animation: bounce 0.5s infinite alternate;
+        }
+        
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-5px); }
+        }
+        
+        .lyrics-display {
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 500px;
+            color: #fff;
+            font-size: 1rem;
+            line-height: 1.8;
+            min-height: 150px;
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .youtube-embed {
+            display: none;
+            margin: 20px auto;
+            max-width: 560px;
+        }
+        
+        .youtube-embed.active {
+            display: block;
+        }
+        
+        .youtube-embed iframe {
+            border-radius: 15px;
+            width: 100%;
+            height: 315px;
+        }
+        
+        .lyrics-line {
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+        
+        .lyrics-line.active {
+            opacity: 1;
+        }
+        
+        /* Knee Proposal Animation */
+        .knee-proposal {
+            position: relative;
+            background: linear-gradient(to bottom, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            padding: 60px 20px;
+            border-radius: 20px;
+            margin: 40px 0;
+            overflow: hidden;
+            text-align: center;
+            min-height: 400px;
+        }
+        
+        .proposer {
+            font-size: 120px;
+            display: inline-block;
+            animation: kneelDown 2s ease-in-out forwards;
+        }
+        
+        @keyframes kneelDown {
+            0% { transform: translateY(-100px); opacity: 0; }
+            30% { transform: translateY(0); opacity: 1; }
+            60% { transform: translateY(20px) rotate(0deg); }
+            80% { transform: translateY(20px) rotate(-5deg); }
+            100% { transform: translateY(20px) rotate(0deg); }
+        }
+        
+        .ring {
+            font-size: 80px;
+            position: absolute;
+            bottom: 30%;
+            right: 30%;
+            opacity: 0;
+            animation: showRing 1s ease-in-out 2s forwards;
+        }
+        
+        @keyframes showRing {
+            to { opacity: 1; transform: scale(1.2); }
+        }
+        
+        .knee-text {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3rem;
+            color: #fff;
+            margin-top: 30px;
+            animation: fadeInUp 1s ease-out 1s forwards;
+            opacity: 0;
+        }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .knee-subtext {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5rem;
+            color: #ffd700;
+            margin-top: 15px;
+            animation: fadeInUp 1s ease-out 1.5s forwards;
+            opacity: 0;
+        }
+        
+        .proposal-buttons {
+            margin-top: 30px;
+            animation: fadeInUp 1s ease-out 2s forwards;
+            opacity: 0;
+        }
+        
+        .yes-ring-btn {
+            background: linear-gradient(45deg, #e84393, #fd79a8);
+            border: none;
+            border-radius: 50px;
+            padding: 20px 50px;
+            font-size: 1.5rem;
+            color: white;
+            cursor: pointer;
+            margin: 10px;
+            transition: all 0.3s;
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .yes-ring-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(232, 67, 147, 0.6);
+        }
+        
+        /* Auto-play music button */
+        .auto-music-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: linear-gradient(45deg, #e84393, #fd79a8);
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            z-index: 1000;
+            transition: all 0.3s;
+        }
+        
+        .auto-music-btn:hover {
+            transform: scale(1.1);
+        }
+        
+        .auto-music-btn.playing {
+            animation: pulse 1s infinite;
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="hearts"></div>
+    
+    <!-- Falling Roses -->
+    <div id="roses"></div>
+
+    <div class="container">
+        <h1 class="title">Happy Valentine's Day 2026</h1>
+        <p class="subtitle">To My Beautiful Wife <span class="highlight">Monika</span></p>
+        
+        <!-- Love Timer -->
+        <div class="card">
+            <h2 style="color: #ffd700; margin-bottom: 20px;">💕 We've Been In Love For 💕</h2>
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="years">0</span>
+                    <span class="countdown-label">Years</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="months">0</span>
+                    <span class="countdown-label">Months</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">0</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">0</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+            </div>
+            <p style="color: #fff; font-style: italic;">And counting every precious second... ⏰</p>
+        </div>
+
+        <!-- Love Letter -->
+        <div class="card">
+            <h2 style="color: #ffd700; margin-bottom: 20px;">💌 A Letter From My Heart</h2>
+            <div class="love-text" id="love-letter"></div>
+            <button class="btn" onclick="revealMessage()">💝 Click to Reveal My Promise 💝</button>
+            <div class="hidden-message" id="secret-message">
+                I promise to love you more with each sunrise,<br>
+                To cherish every moment we share,<br>
+                To be your strength when you need support,<br>
+                And your biggest fan in all you do.<br><br>
+                You are my forever and always. 💍<br>
+                I love you to the moon and back! 🌙
+            </div>
+        </div>
+
+        <!-- Memory Gallery -->
+        <div class="card">
+            <h2 style="color: #ffd700; margin-bottom: 20px;">📸 Our Precious Memories</h2>
+            <div class="photo-gallery">
+                <div class="photo-frame">
+                    <div class="photo-placeholder">💑</div>
+                    <p style="text-align: center; margin-top: 10px; color: #333;">First Meeting</p>
+                </div>
+                <div class="photo-frame">
+                    <div class="photo-placeholder">✈️</div>
+                    <p style="text-align: center; margin-top: 10px; color: #333;">Adventures</p>
+                </div>
+                <div class="photo-frame">
+                    <div class="photo-placeholder">💍</div>
+                    <p style="text-align: center; margin-top: 10px; color: #333;">Our Wedding</p>
+                </div>
+                <div class="photo-frame">
+                    <div class="photo-placeholder">🏠</div>
+                    <p style="text-align: center; margin-top: 10px; color: #333;">Our Home</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Hearts -->
+        <div class="card">
+            <h2 style="color: #ffd700; margin-bottom: 20px;">💖 Click the Hearts 💖</h2>
+            <div style="font-size: 3rem; cursor: pointer;">
+                <span onclick="showLove(1)">💖</span>
+                <span onclick="showLove(2)">💕</span>
+                <span onclick="showLove(3)">💗</span>
+                <span onclick="showLove(4)">💓</span>
+                <span onclick="showLove(5)">💝</span>
+            </div>
+            <p id="love-message" style="color: #ffd700; margin-top: 20px; font-size: 1.3rem; min-height: 30px;"></p>
+        </div>
+
+        <!-- Knee Proposal Animation -->
+        <div class="card knee-proposal">
+            <div class="proposer">👨</div>
+            <div class="ring">💍</div>
+            <p class="knee-text">Monika, Will You Marry Me?</p>
+            <p class="knee-subtext">I love you more than words can say...</p>
+            <div class="proposal-buttons">
+                <button class="yes-ring-btn" onclick="kneeYes()">💍 Yes, I Will!</button>
+            </div>
+        </div>
+
+        <!-- Paris Proposal Section -->
+        <div class="paris-proposal">
+            <div class="paris-night" id="paris-night"></div>
+            <div class="eiffel-tower">🗼</div>
+            <p class="proposal-text">Will You Marry Me, Monika? 💍</p>
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn" style="background: linear-gradient(45deg, #e84393, #fd79a8);" onclick="sayYes()">💍 Yes, I Will! 💍</button>
+                <button class="btn" style="background: linear-gradient(45deg, #6c5ce7, #a29bfe);" onclick="showMaybe()">🤔 Maybe 💭</button>
+            </div>
+            <p id="proposal-response" style="color: #ffd700; text-align: center; margin-top: 20px; font-size: 1.5rem; font-family: 'Dancing Script', cursive;"></p>
+        </div>
+
+        <!-- Music Player -->
+        <div class="card music-player">
+            <h2 class="music-title">🎵 Tujh Mein Rab Dikhta Hai 🎵</h2>
+            <div class="song-list">
+                <button class="song-btn" onclick="playMusic()">▶️ Play Your Song</button>
+                <button class="song-btn" onclick="stopMusic()">⏹️ Stop Music</button>
+            </div>
+            <p id="now-playing" class="now-playing"></p>
+            <div id="lyrics-display" class="lyrics-display"></div>
+        </div>
+
+        <!-- Final Message -->
+        <div class="card" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); color: #5d4037;">
+            <h2 style="font-family: 'Great Vibes', cursive; font-size: 3rem; color: #c0392b; margin-bottom: 20px;">
+                I Love You More Than Words Can Say
+            </h2>
+            <p style="font-size: 1.2rem; line-height: 1.8;">
+                Thank you for being my wife, my partner, my best friend, and my greatest love.
+                Every day with you is a gift I treasure.
+                Happy Valentine's Day 2026, Monika! 💕
+                <br><br>
+                💘 Valentine's Day - February 14, 2026 💘
+            </p>
+            <p style="margin-top: 20px; font-style: italic; color: #e74c3c;">
+                Forever Yours,<br>
+                Nikunj 💕
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Global music player for background music
+        let bgMusic = null;
+        let isBgMusicPlaying = false;
+        
+        // Default background song
+        const bgSong = {
+            name: 'Tum Hi Ho',
+            artist: 'Aashiqui 2',
+            url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3'
+        };
+        
+        function toggleBgMusic() {
+            const btn = document.getElementById('bg-music-btn');
+            
+            if (!bgMusic) {
+                bgMusic = new Audio(bgSong.url);
+                bgMusic.loop = true;
+                bgMusic.volume = 0.5;
+            }
+            
+            if (isBgMusicPlaying) {
+                bgMusic.pause();
+                btn.innerHTML = '🎵';
+                btn.classList.remove('playing');
+            } else {
+                bgMusic.play().catch(e => console.log('Autoplay blocked'));
+                btn.innerHTML = '⏸️';
+                btn.classList.add('playing');
+            }
+            isBgMusicPlaying = !isBgMusicPlaying;
+        }
+        
+        function kneeYes() {
+            const response = document.querySelector('.knee-subtext');
+            response.innerHTML = '💕💍 YES! You made me the happiest person! 💍💕';
+            response.style.color = '#ff6b6b';
+            response.style.fontSize = '2rem';
+            
+            // Celebration
+            for (let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.innerHTML = ['💍', '💕', '❤️', '💖', '🎉', '🌹'][Math.floor(Math.random() * 6)];
+                    confetti.style.position = 'fixed';
+                    confetti.style.left = Math.random() * 100 + '%';
+                    confetti.style.top = '50%';
+                    confetti.style.fontSize = '40px';
+                    confetti.style.transition = 'all 2s ease-out';
+                    confetti.style.zIndex = '1000';
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => {
+                        confetti.style.transform = `translate(${Math.random() * 500 - 250}px, ${Math.random() * -500 - 200}px) scale(0)`;
+                        confetti.style.opacity = '0';
+                    }, 50);
+                    
+                    setTimeout(() => confetti.remove(), 2000);
+                }, i * 80);
+            }
+        }
+        
+        // Generate floating hearts
+        function createHearts() {
+            const container = document.getElementById('hearts');
+            const heartSymbols = ['💕', '💖', '💗', '💓', '💝', '❤️', '💘'];
+            
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                heart.innerHTML = heartSymbols[Math.floor(Math.random() * heartSymbols.length)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDuration = (Math.random() * 5 + 5) + 's';
+                heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+                container.appendChild(heart);
+                
+                setTimeout(() => heart.remove(), 10000);
+            }, 300);
+        }
+
+        // Generate falling roses
+        function createRoses() {
+            const container = document.getElementById('roses');
+            
+            setInterval(() => {
+                const rose = document.createElement('div');
+                rose.className = 'rose';
+                rose.innerHTML = '🌹';
+                rose.style.left = Math.random() * 100 + '%';
+                rose.style.top = '-50px';
+                rose.style.animationDuration = (Math.random() * 3 + 4) + 's';
+                container.appendChild(rose);
+                
+                setTimeout(() => rose.remove(), 7000);
+            }, 2000);
+        }
+
+        // Love timer calculation
+        function updateTimer() {
+            // Set your anniversary date here!
+            const startDate = new Date('2018-06-15T00:00:00'); // Change this!
+            const now = new Date();
+            const diff = now - startDate;
+            
+            const years = Math.floor(diff / (365.25 * 24 * 60 * 60 * 1000));
+            const months = Math.floor((diff % (365.25 * 24 * 60 * 60 * 1000)) / (30.44 * 24 * 60 * 60 * 1000));
+            const days = Math.floor((diff % (30.44 * 24 * 60 * 60 * 1000)) / (24 * 60 * 60 * 1000));
+            const hours = Math.floor((diff % (24 * 60 * 60 * 1000)) / (60 * 60 * 1000));
+            
+            document.getElementById('years').textContent = years;
+            document.getElementById('months').textContent = months;
+            document.getElementById('days').textContent = days;
+            document.getElementById('hours').textContent = hours;
+        }
+
+        // Typewriter effect for love letter
+        function typeWriter() {
+            const text = `My Dearest Monika,
+
+Every day with you feels like Valentine's Day. From the moment I met you, I knew my life would never be the same. You are my best friend, my partner, my confidante, and my greatest love. My dearest Monika, you are my Valentine every day!
+
+Through every challenge and every joy, you have been my rock. Your smile brightens my darkest days, and your laughter is the music that fills my heart with happiness.
+
+I promise to love you more with each passing day, to support your dreams, to hold your hand through every adventure, and to always remind you how incredibly special you are to me.
+
+Thank you for being my wife, my love, my everything. Happy Valentine's Day 2026! 💕`;
+            
+            const element = document.getElementById('love-letter');
+            let i = 0;
+            
+            function type() {
+                if (i < text.length) {
+                    element.innerHTML += text.charAt(i) === '\n' ? '<br>' : text.charAt(i);
+                    i++;
+                    setTimeout(type, 30);
+                }
+            }
+            
+            type();
+        }
+
+        // Reveal hidden message
+        function revealMessage() {
+            const msg = document.getElementById('secret-message');
+            msg.style.display = 'block';
+            event.target.style.display = 'none';
+            
+            // Create burst of hearts
+            for (let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.style.position = 'fixed';
+                    heart.style.left = '50%';
+                    heart.style.top = '50%';
+                    heart.style.fontSize = '30px';
+                    heart.innerHTML = '💖';
+                    heart.style.transform = `translate(-50%, -50%) rotate(${Math.random() * 360}deg)`;
+                    heart.style.transition = 'all 1s ease-out';
+                    heart.style.zIndex = '1000';
+                    document.body.appendChild(heart);
+                    
+                    setTimeout(() => {
+                        heart.style.transform = `translate(${Math.random() * 400 - 200}px, ${Math.random() * 400 - 200}px) scale(0)`;
+                        heart.style.opacity = '0';
+                    }, 50);
+                    
+                    setTimeout(() => heart.remove(), 1000);
+                }, i * 50);
+            }
+        }
+
+        // Show love messages
+        const messages = [
+            "You are my sunshine on a cloudy day! ☀️",
+            "Your smile is the most beautiful thing I've ever seen! 😊",
+            "I fall in love with you more every single day! 💕",
+            "You make my heart skip a beat! 💓",
+            "You are my forever and always! 💍"
+        ];
+
+        function showLove(num) {
+            document.getElementById('love-message').textContent = messages[num - 1];
+            
+            // Floating hearts effect
+            const btn = event.target;
+            const rect = btn.getBoundingClientRect();
+            
+            for (let i = 0; i < 5; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '💕';
+                heart.style.position = 'fixed';
+                heart.style.left = rect.left + rect.width/2 + 'px';
+                heart.style.top = rect.top + 'px';
+                heart.style.fontSize = '20px';
+                heart.style.pointerEvents = 'none';
+                heart.style.transition = 'all 1s ease-out';
+                heart.style.zIndex = '1000';
+                document.body.appendChild(heart);
+                
+                setTimeout(() => {
+                    heart.style.transform = `translate(${Math.random() * 100 - 50}px, -100px)`;
+                    heart.style.opacity = '0';
+                }, 50);
+                
+                setTimeout(() => heart.remove(), 1000);
+            }
+        }
+        
+        // Paris Night - Create stars
+        function createParisStars() {
+            const container = document.getElementById('paris-night');
+            for (let i = 0; i < 50; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 50 + '%';
+                star.style.width = Math.random() * 3 + 1 + 'px';
+                star.style.height = star.style.width;
+                star.style.animationDelay = Math.random() * 2 + 's';
+                container.appendChild(star);
+            }
+            
+            // Create floating hearts
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.className = 'heart-up';
+                heart.innerHTML = '💕';
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                container.appendChild(heart);
+                setTimeout(() => heart.remove(), 4000);
+            }, 500);
+        }
+        
+        // Proposal response
+        function sayYes() {
+            const response = document.getElementById('proposal-response');
+            response.innerHTML = '💕💍 YES! You made me the happiest person! 💍💕<br>Paris, I Love You! 🇫🇷❤️';
+            response.style.animation = 'fadeIn 0.5s';
+            
+            // Celebration
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.innerHTML = ['💍', '💕', '❤️', '💖', '🎉'][Math.floor(Math.random() * 5)];
+                    confetti.style.position = 'fixed';
+                    confetti.style.left = Math.random() * 100 + '%';
+                    confetti.style.top = '50%';
+                    confetti.style.fontSize = '30px';
+                    confetti.style.transition = 'all 1.5s ease-out';
+                    confetti.style.zIndex = '1000';
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => {
+                        confetti.style.transform = `translate(${Math.random() * 400 - 200}px, ${Math.random() * -400 - 100}px) scale(0)`;
+                        confetti.style.opacity = '0';
+                    }, 50);
+                    
+                    setTimeout(() => confetti.remove(), 1500);
+                }, i * 100);
+            }
+        }
+        
+        function showMaybe() {
+            const responses = [
+                "Take your time, my love... 💕",
+                "I'll wait for you forever! 💖",
+                "Think about it under the Paris stars... 🌟",
+                "My heart belongs to you, Monika! 💍"
+            ];
+            document.getElementById('proposal-response').innerHTML = responses[Math.floor(Math.random() * responses.length)];
+        }
+        
+        // Background Music
+        let currentAudio = null;
+        
+        const song = {
+            name: 'Tujh Mein Rab Dikhta Hai', 
+            artist: 'Mann',
+            localAudio: 'tujh_mein_rab_dikhta.mp3',
+            lyrics: `🎵 Tujh Mein Rab Dikhta Hai - Mann 🎵
+
+तुझ में रब दिखता है
+मेरे दिल में तेरा ही मकान है
+तुझ में रब दिखता है
+मेरे दिल में तेरा ही ठिकाना है
+
+तू है तो ज़िंदगी है
+तेरे बिना अधूरी है
+तू है मेरी ज़िंदगी
+तू है मेरी खुशी
+तू है मेरी दुनिया
+
+तुझ में रब दिखता है
+मेरी आँखों में तेरा ही चेहरा है
+तुझ में रब दिखता है
+मेरे दिल में तेरा ही बसेरा है
+
+मैं तेरे बिना अधूरा हूँ
+तू मेरा पूरा है
+तुझ में रब दिखता है
+ये मेरा भाग्य है`
+        };
+        
+        function playMusic() {
+            // Remove playing class from all buttons
+            document.querySelectorAll('.song-btn').forEach(btn => btn.classList.remove('playing'));
+            event.target.classList.add('playing');
+            
+            // Stop if already playing
+            if (currentAudio) {
+                currentAudio.pause();
+            }
+            
+            // Create new audio
+            currentAudio = new Audio(song.localAudio);
+            currentAudio.volume = 0.7;
+            currentAudio.loop = true; // Loop the song
+            
+            // Update now playing text
+            const nowPlaying = document.getElementById('now-playing');
+            nowPlaying.innerHTML = `<span class='music-note'>🎵</span> Now Playing: ${song.name} - ${song.artist} <span style="color:#90EE90;margin-left:10px;">🔁</span>`;
+            
+            // Display lyrics
+            const lyricsDisplay = document.getElementById('lyrics-display');
+            lyricsDisplay.innerHTML = song.lyrics.replace(/\n/g, '<br>');
+            
+            // Play the music
+            currentAudio.play().catch(e => console.log('Click to play:', e));
+        }
+        
+        function stopMusic() {
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio = null;
+            }
+            document.querySelectorAll('.song-btn').forEach(btn => btn.classList.remove('playing'));
+            document.getElementById('now-playing').textContent = '';
+            document.getElementById('lyrics-display').textContent = '';
+        }
+
+        // Initialize
+        window.onload = function() {
+            createHearts();
+            createRoses();
+            updateTimer();
+            setInterval(updateTimer, 60000); // Update every minute
+            typeWriter();
+            createParisStars();
+            
+            // Show lyrics on page load
+            const lyricsDisplay = document.getElementById('lyrics-display');
+            lyricsDisplay.innerHTML = song.lyrics.replace(/\n/g, '<br>');
+            document.getElementById('now-playing').innerHTML = '🎵 Click "Play Your Song" to start music!';
+        };
+
+        // Add 3D tilt effect to cards
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = (y - centerY) / 20;
+                const rotateY = (centerX - x) / 20;
+                
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0)';
+            });
+        });
+    </script>
+
+    <!-- Background Music Button -->
+    <button id="bg-music-btn" class="auto-music-btn" onclick="toggleBgMusic()">🎵</button>
+</body>
+</html>
